@@ -1,0 +1,42 @@
+{
+  "name": "gpu-benchmark-hub",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Interactive GPU benchmark comparison dashboard — AMD MI300X, MI250X vs NVIDIA H100, A100, and more",
+  "author": "abangsmoky",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.4",
+    "react": "^18.3.1",
+    "react-chartjs-2": "^5.2.0",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "eslint": "^8.57.0",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "vite": "^5.4.0"
+  },
+  "keywords": [
+    "gpu",
+    "benchmark",
+    "amd",
+    "nvidia",
+    "rocm",
+    "cuda",
+    "mi300x",
+    "h100",
+    "comparison",
+    "chart",
+    "dashboard"
+  ]
+}
